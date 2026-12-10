@@ -1,6 +1,4 @@
-package com.accessmodifiers02;
-
-import com.accessmodifiers01.TestDemo1;
+package com.accessmodifiers01;
 
 public class TestDemo3 extends TestDemo1{
 

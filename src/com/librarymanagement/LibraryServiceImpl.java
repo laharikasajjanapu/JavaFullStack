@@ -12,7 +12,7 @@ public class LibraryServiceImpl implements LibraryService {
 			count++;
 			System.out.println("Book added successfully");
 		} else {
-			System.out.println("Sorry library is full go for another!!!!!!!!!1");
+			System.out.println("Sorry library is full go for another!!!!!!!!!");
 			return;
 		}
 	}
@@ -31,6 +31,10 @@ public class LibraryServiceImpl implements LibraryService {
 				System.out.println("book updated successully");
 				return;
 			}
+			else {
+				System.out.println("The book with given id does not exist");
+				return;
+			}
 		}
 
 	}
@@ -38,7 +42,6 @@ public class LibraryServiceImpl implements LibraryService {
 	@Override
 	public void deleteBook(int bookId) {
 		System.out.println("request for delete!!!!!!!!!!!!!");
-		// int[]== 1 2 3 4 5=== 1 2 4 4 5== 1 2 4 5 5== 1 2 4 5 0   null
 		for (int i = 0; i < count; i++) {
 			if(bookId==books[i].getBookId()) {
 				for(int j=i;j<count-1;j++) {//j=2  3
@@ -46,6 +49,10 @@ public class LibraryServiceImpl implements LibraryService {
 				}
 				books[count-1]=null;
 				count--;
+				return;
+			}
+			else {
+				System.out.println("The book with given id does not exist");
 				return;
 			}
 		}

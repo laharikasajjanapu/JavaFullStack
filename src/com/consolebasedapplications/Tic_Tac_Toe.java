@@ -52,7 +52,7 @@ public class Tic_Tac_Toe {
 
     static boolean isMatched() {
 
-        // Check Rows
+       
         for (int i = 0; i < 3; i++) {
 
             if (board[i][0] != ' ' &&
@@ -63,7 +63,7 @@ public class Tic_Tac_Toe {
             }
         }
 
-        // Check Columns
+        
         for (int j = 0; j < 3; j++) {
 
             if (board[0][j] != ' ' &&
@@ -74,7 +74,7 @@ public class Tic_Tac_Toe {
             }
         }
 
-        // Check Diagonal
+      
         if (board[0][0] != ' ' &&
                 board[0][0] == board[1][1] &&
                 board[1][1] == board[2][2]) {
@@ -109,7 +109,6 @@ public class Tic_Tac_Toe {
 
         while (count < 9) {
 
-            // Player 1
             System.out.println(p1 + " (X), choose a position (1 to 9):");
 
             int mark = sc.nextInt();
@@ -132,7 +131,7 @@ public class Tic_Tac_Toe {
                 break;
             }
 
-            // Player 2
+           
             System.out.println(p2 + " (O), choose a position (1 to 9):");
 
             mark = sc.nextInt();
@@ -149,7 +148,6 @@ public class Tic_Tac_Toe {
             }
         }
 
-        // Draw Condition
         if (!isMatched() && count == 9) {
             System.out.println("Game Draw!");
         }

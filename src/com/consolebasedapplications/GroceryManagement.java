@@ -2,7 +2,7 @@ package com.consolebasedapplications;
 
 import java.util.Scanner;
 
-public class Blinkit {
+public class GroceryManagement {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
