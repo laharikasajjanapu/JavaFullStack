@@ -56,7 +56,7 @@ public class Tic_Tac_Toe {
 		}
 
 		// Check Diagonal
-		if (board[0][0] == currentPlayer && board[0][0] == currentPlayer && board[1][1] == currentPlayer) {
+		if (board[0][0] == currentPlayer && board[1][1] == currentPlayer && board[2][2] == currentPlayer) {
 
 			return true;
 		}
@@ -73,7 +73,6 @@ public class Tic_Tac_Toe {
 
 		System.out.println("---------Welcome to Tic Tac Toe Game---------");
 		System.out.println("---------------------------------------------");
-		Scanner sc = new Scanner(System.in);
 
 		while (true) {
 			board();
