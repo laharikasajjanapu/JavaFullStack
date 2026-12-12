@@ -50,6 +50,7 @@ public class LibraryServiceImpl implements LibraryService {
 				books[count-1]=null;
 				count--;
 				return;
+				
 			}
 			else {
 				System.out.println("The book with given id does not exist");
@@ -88,6 +89,16 @@ public class LibraryServiceImpl implements LibraryService {
 		}
 		System.out.println("===================================");
 
+	}
+
+	@Override
+	public boolean bookExists(int bookId) {
+		for(int i=0;i<count;i++) {
+			if(bookId==books[i].getBookId()) {
+				return true;
+			}
+		}
+		return false;
 	}
 
 }

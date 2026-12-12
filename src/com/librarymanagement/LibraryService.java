@@ -12,4 +12,6 @@ public interface LibraryService {
 	
 	void findAllBooks();
 
+	boolean bookExists(int bookId);
+
 }

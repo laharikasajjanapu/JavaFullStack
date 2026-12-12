@@ -8,7 +8,7 @@ public class LibraryManagement {
 		System.out.println("start using our app!!!!!!!!!!");
 		Scanner scanner = new Scanner(System.in);
 		LibraryService libraryService = new LibraryServiceImpl();
-   boolean flag=true;
+		boolean flag = true;
 		while (flag) {
 			System.out.println("1.Create book");
 			System.out.println("2.Update book");
@@ -32,28 +32,47 @@ public class LibraryManagement {
 				double price = scanner.nextDouble();
 				System.out.println("enter year");
 				int year = scanner.nextInt();
-				
-				Book book=new  Book(bookId, name, aothor, price, year);
+
+				Book book = new Book(bookId, name, aothor, price, year);
 				libraryService.createBook(book);
 				break;
 
 			}
+
 			case 2: {
-				System.out.println("enter book id");
+
+				System.out.println("Enter book ID");
 				int bookId = scanner.nextInt();
-				System.out.println("enter book name");
-				scanner.nextLine();
-				String name = scanner.nextLine();
-				System.out.println("enter book author");
-				String aothor = scanner.nextLine();
-				System.out.println("enter price");
-				double price = scanner.nextDouble();
-				System.out.println("enter year");
-				int year = scanner.nextInt();
-				
-				libraryService.updateBook(bookId, name, aothor, price, year);
-               break;
+
+				if (libraryService.bookExists(bookId)) {
+
+					System.out.println("Book ID exists! You can update the details.");
+
+					scanner.nextLine();
+
+					System.out.println("Enter book name");
+					String name = scanner.nextLine();
+
+					System.out.println("Enter book author");
+					String author = scanner.nextLine();
+
+					System.out.println("Enter price");
+					double price = scanner.nextDouble();
+
+					System.out.println("Enter year");
+					int year = scanner.nextInt();
+
+					libraryService.updateBook(bookId, name, author, price, year);
+
+				} else {
+
+					System.out.println("Book ID does not exist! Please enter a valid ID.");
+
+				}
+
+				break;
 			}
+
 			case 3: {
 				System.out.println("enter book id");
 				int bookId = scanner.nextInt();
@@ -66,21 +85,21 @@ public class LibraryManagement {
 				libraryService.findBookById(bookId);
 				break;
 			}
-			case 5:{
+			case 5: {
 				libraryService.findAllBooks();
 				break;
 			}
-			case 6 :{
+			case 6: {
 				System.out.println("Thanks for coming visit again");
-				flag=false;
+				flag = false;
 				break;
 			}
 			default:
 				System.out.println("Invalid choice choose again");
-                break;
+				break;
 			}
 		}
-		
+
 		scanner.close();
 	}
 

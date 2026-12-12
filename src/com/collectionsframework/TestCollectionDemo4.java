@@ -32,6 +32,9 @@ public class TestCollectionDemo4 {
 		
 		fruits.retainAll(vegetables);
 		fruits.removeAll(fruits);
+		
+//		remove(Object o):Removes the first occurrence of the specified element from this list, 
+//		if it is present (optional operation).
 		fruits.remove("Apple");
 		System.out.println(fruits);
 		

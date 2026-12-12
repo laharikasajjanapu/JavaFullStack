@@ -13,7 +13,7 @@ public class GroceryManagement {
 
 		do {
 
-			System.out.println("\n========= BLINKIT STORE =========");
+			System.out.println("\n========= GROCERY STORE =========");
 			System.out.println("\nAvailable Categories:");
 			System.out.println("1. Fruits");
 			System.out.println("2. Vegetables");
