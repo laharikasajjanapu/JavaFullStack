@@ -23,6 +23,7 @@ public class TestVectorDemo {
 		Enumeration<Integer> en=v.elements();
 		while(en.hasMoreElements()) {
 			System.out.println(en.nextElement());
+//			v.addElement(6); --> OutOfMemoryError 
 		}
 		System.out.println(v);
 	}

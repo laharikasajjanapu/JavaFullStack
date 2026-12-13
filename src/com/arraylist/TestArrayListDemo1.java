@@ -26,7 +26,7 @@ public class TestArrayListDemo1 {
 		
 		ArrayList l=new ArrayList(10);
 		
-//		Heterogeneous data can be allowed without generics
+//		Heterogeneous data can be allowed without generics but it may lead to poor performance.
 		List l2=new ArrayList();
 		
 		l2.add(12);
