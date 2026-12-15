@@ -8,6 +8,10 @@ import java.util.Scanner;
 //Heart=earth
 //race=care
 public class Anagram {
+	
+	Anagram(){
+		return;
+	}
 
 	public static void main(String[] args) {
 		
@@ -35,6 +39,8 @@ public class Anagram {
 		else {
 			System.out.println("Given Strings are not Anagram");
 		}
+		
+		
 	}
 
 }
