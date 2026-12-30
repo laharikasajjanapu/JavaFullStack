@@ -3,7 +3,7 @@ package com.java8features;
 import java.util.function.Predicate;
 
 //Predicate : Conditional checks
-public class TestJ7Demo7 {
+public class TestPredicate {
 
 	public static void main(String[] args) {
 		

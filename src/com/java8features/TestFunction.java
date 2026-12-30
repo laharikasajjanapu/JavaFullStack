@@ -2,7 +2,7 @@ package com.java8features;
 
 import java.util.function.Function;
 
-public class TestJ8Demo8 {
+public class TestFunction {
 
 	public static void main(String[] args) {
 		

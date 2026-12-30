@@ -1,4 +1,4 @@
-package com.java8features;
+package com.multithreading;
 
 
 class Thread1 extends  Thread{
