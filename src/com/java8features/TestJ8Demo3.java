@@ -1,6 +1,6 @@
 package com.java8features;
 
-interface In4{
+interface In2{
 	int sqr(int i);
 }
 public class TestJ8Demo3 {
@@ -11,11 +11,10 @@ public class TestJ8Demo3 {
 		
 //		[OR]
 				
-		In4 i = (n) -> {
+		In2 i = (n) -> {
 			int mul= n*n;
 			return mul;
 		};
-		
 		
 		System.out.println(i.sqr(10));
 	}
